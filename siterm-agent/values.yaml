@@ -26,7 +26,8 @@ deploymentType: StatefulSet
 #  pullPolicy: Always
 #  image: latest-20240614
 
-#osrelease: el8, el9, el10 - OS release to use for Agent. The default is el10.
+#osrelease: el9, el10, u22, u24, u26 - OS release to use for Agent. The default is el10.
+#           el9 and u22 are close to end of support; use el10, u24 or u26 for new installs.
 #           For the lldpd daemon to work properly, it might require enforcing a specific OS release.
 #osrelease: el10. # NOTE: This value is at the top level. Not under the image.
 
