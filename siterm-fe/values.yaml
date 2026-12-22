@@ -176,6 +176,15 @@ environment_file: |
   MARIA_DB_HOST=localhost
   MARIA_DB_PORT=3306
   MARIA_DB_DATABASE=sitefe
+  # Slack reports (SlackReporter). Each committed delta is reported once provisioning ends:
+  # success, failure, release or timeout. The webhook URL is a credential; this value is stored in a Kubernetes Secret.
+  #SLACK_WEBHOOK_URL=https://hooks.slack.com/services/<REPLACE_ME>
+  # Site status summary on a schedule: 5-field cron in UTC, quoted (this file is also read by bash).
+  #SLACK_SUMMARY_SCHEDULE="0 8 * * 1-5"
+  # Summary webhook, if it should go to another channel (default: SLACK_WEBHOOK_URL).
+  #SLACK_SUMMARY_WEBHOOK_URL=https://hooks.slack.com/services/<REPLACE_ME>
+  # Overall summary states that are sent (default: all). WARNING,FAILED sends only when something is wrong.
+  #SLACK_SUMMARY_SEND=OK,WARNING,FAILED
 
 # SSH Keys for communications with Network devices
 # In case ansible is configured to use ssh key, add path to private key here.
